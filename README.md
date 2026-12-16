@@ -18,4 +18,4 @@ Keep the baseline in a trusted location outside the monitored directory. This is
 
 ## Learning notes
 
-This is an AI-assisted educational starter project. Sample data is fictional. Review the source code, run the tests, and document your own improvements and observations before presenting it as portfolio work.
+This is an educational starter project. Sample data is fictional. Review the source code, run the tests, and document your own improvements and observations before presenting it as portfolio work.
